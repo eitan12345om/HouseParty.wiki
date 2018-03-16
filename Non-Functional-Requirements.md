@@ -14,5 +14,5 @@ The playlists are updated instantly, but 100 milliseconds is a planned limit bef
 2. Add a counter to limit the ability for all users to add new songs once a playlist reaches 100.
 3. Must support minimum API level 21.
 4. Our interface design only allows a user to be viewing one playlist at a time.
-5. Each playlist has a blacklist the host can add and remove users from.
+5. Each playlist will have a blacklist the host can add and remove users from.
 6. Completed in Sprint 2. When creating a playlist, the user has the option of setting a passcode, and must remember that passcode to access the playlist.
