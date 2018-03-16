@@ -5,7 +5,6 @@
 [Component-Deployment Diagram](https://creately.com/diagram/jeq2dlvy2/BFW3zPK6sZrTDOlI7jII8cdkk%3D)
 
 [Class Diagram](https://creately.com/diagram/jeq2dlvy5/2Qq6xPLz5jEyQ5ySgG35dJsTQ%3D)
-(Still needs multiplicity)
 
 [State Diagram](https://creately.com/diagram/jeq2dlvy1/JuMT3opZP3KHCQV9aYWHZ5udtI%3D)
 
